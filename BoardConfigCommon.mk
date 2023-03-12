@@ -73,7 +73,6 @@ BOARD_KERNEL_CMDLINE := \
     cgroup.memory=nokmem,nosocket \
     loop.max_part=7 \
     lpm_levels.sleep_disabled=1 \
-    msm_rtb.filter=0x237 \
     pcie_ports=compat \
     service_locator.enable=1 \
     swiotlb=0 \
