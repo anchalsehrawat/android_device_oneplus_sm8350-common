@@ -144,6 +144,9 @@ include hardware/oplus/sepolicy/common/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += \
     $(COMMON_PATH)/sepolicy/vendor
 
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+	$(COMMON_PATH)/duck-rkp/compatibility_matrix.xml
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --set_hashtree_disabled_flag

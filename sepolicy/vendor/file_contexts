@@ -1,0 +1,2 @@
+# Duck RKP
+/vendor/bin/duck_rkp u:object_r:duck_rkp_exec:s0

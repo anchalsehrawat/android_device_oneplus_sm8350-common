@@ -140,7 +140,8 @@ TARGET_INCLUDES_DolbyVision := true
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey \
-    wvmkiller
+    wvmkiller \
+    duck_rkp
 
 # Fastboot
 PRODUCT_PACKAGES += \
