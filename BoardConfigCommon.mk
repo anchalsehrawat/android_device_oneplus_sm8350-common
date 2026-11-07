@@ -147,6 +147,9 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 	$(COMMON_PATH)/duck-rkp/compatibility_matrix.xml
 
+DEVICE_MANIFEST_FILE += \
+	$(COMMON_PATH)/vintf/manifest_keymint_rkp.xml
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --set_hashtree_disabled_flag
